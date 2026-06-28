@@ -1,0 +1,19 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: #f8fafc;
+  color: #334155;
+  min-height: 100vh;
+}
+
+* {
+  box-sizing: inherit;
+}
+
+/* Helper flex layout to push our global footer to the very bottom */
+.main-layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
